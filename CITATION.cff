@@ -9,6 +9,7 @@ authors:
 version: 1.0.0
 date-released: 2026-12-07
 license: MIT
+doi: 10.5281/zenodo.24957617
 repository-code: "https://github.com/RyanGautreaux/py-pocket-ry"
 abstract: "A desktop focus coach for people with ADHD. A small pixel-art character sits on top of other windows and checks in on a timer with prompts across four areas: focus, body, emotional and systems."
 keywords:
